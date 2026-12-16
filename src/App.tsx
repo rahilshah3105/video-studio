@@ -52,6 +52,8 @@ import {
   AlertCircle,
   Info,
 } from 'lucide-react';
+import { SuiteHub } from './mint-ui';
+import './mint-ui/mint.css';
 import './App.css';
 
 // Default Configurations
@@ -1074,6 +1076,14 @@ function App() {
           </div>
         </aside>
       </main>
+
+      <SuiteHub
+        id="other-projects"
+        eyebrow="More projects"
+        title="Explore other projects"
+        intro="Discover the other projects in the suite."
+        exclude={['Video Studio']}
+      />
 
       {/* Hidden input for MergerList additional uploads */}
       <input
