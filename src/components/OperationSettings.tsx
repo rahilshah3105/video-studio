@@ -1,4 +1,6 @@
 import React, { useRef, useState } from 'react';
+// @ts-ignore
+import { MintSelect } from '../mint-ui';
 import {
   VideoOperation,
   SpeedSettings,
@@ -261,15 +263,14 @@ export const OperationSettings: React.FC<OperationSettingsProps> = ({
 
         <div className="setting-control-group">
           <label>Fit Mode</label>
-          <select
+          <MintSelect
             value={scale.fitMode}
-            onChange={(e) => setScale({ ...scale, fitMode: e.target.value as ScaleSettings['fitMode'] })}
-            className="custom-select"
+            onChange={(e: any) => setScale({ ...scale, fitMode: e.target.value as ScaleSettings['fitMode'] })}
           >
             <option value="stretch">Stretch to Fit</option>
             <option value="fit">Fit Container (Letterbox/Pillars)</option>
             <option value="fill">Fill & Crop Center</option>
-          </select>
+          </MintSelect>
         </div>
       </div>
     );
@@ -378,10 +379,9 @@ export const OperationSettings: React.FC<OperationSettingsProps> = ({
 
         <div className="setting-control-group">
           <label>Compression Preset Speed</label>
-          <select
+          <MintSelect
             value={compress.preset}
-            onChange={(e) => setCompress({ ...compress, preset: e.target.value as CompressSettings['preset'] })}
-            className="custom-select"
+            onChange={(e: any) => setCompress({ ...compress, preset: e.target.value as CompressSettings['preset'] })}
           >
             <option value="ultrafast">Ultrafast (Low Comp efficiency)</option>
             <option value="superfast">Superfast</option>
@@ -392,7 +392,7 @@ export const OperationSettings: React.FC<OperationSettingsProps> = ({
             <option value="slow">Slow</option>
             <option value="slower">Slower (High quality efficiency)</option>
             <option value="veryslow">Veryslow (Long processing)</option>
-          </select>
+          </MintSelect>
         </div>
       </div>
     );
@@ -537,10 +537,9 @@ export const OperationSettings: React.FC<OperationSettingsProps> = ({
 
             <div className="setting-control-group">
               <label>Screen Anchor Position</label>
-              <select
+              <MintSelect
                 value={watermark.position}
-                onChange={(e) => setWatermark({ ...watermark, position: e.target.value as WatermarkSettings['position'] })}
-                className="custom-select"
+                onChange={(e: any) => setWatermark({ ...watermark, position: e.target.value as WatermarkSettings['position'] })}
               >
                 <option value="topLeft">Top Left</option>
                 <option value="topRight">Top Right</option>
@@ -548,7 +547,7 @@ export const OperationSettings: React.FC<OperationSettingsProps> = ({
                 <option value="bottomRight">Bottom Right</option>
                 <option value="center">Center Overlay</option>
                 <option value="custom">Custom Drag Positioning</option>
-              </select>
+              </MintSelect>
             </div>
 
             <div className="setting-helper-text-drag">
