@@ -928,7 +928,17 @@ function App() {
           <span className="brand-name">CineWASM Operations Suite</span>
         </div>
 
-        <div style={{ display: 'flex', alignItems: 'center' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+          <a
+            href="https://mintkit.onrender.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="footer-link-policy"
+            style={{ textDecoration: 'none', fontWeight: 600 }}
+            title="Visit ToolTrove Hub"
+          >
+            ToolTrove ↗
+          </a>
           <div className="engine-status-badge">
             <Cpu size={14} className={engineStatus === 'loading' ? 'animate-spin' : ''} />
             <span>WASM Core:</span>
@@ -1156,7 +1166,10 @@ function App() {
 
       {/* Structured Footer */}
       <footer className="app-footer">
-        <div className="footer-left">
+        <div className="footer-left" style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+          <a href="https://mintkit.onrender.com/" target="_blank" rel="noopener noreferrer" className="footer-link-policy" style={{ textDecoration: 'none', fontWeight: 600 }}>
+            ToolTrove
+          </a>
           <button className="footer-link-policy" onClick={() => setShowPrivacyModal(true)}>
             Privacy Policy
           </button>
