@@ -36,16 +36,6 @@ export const ALL_APPS = [
     iconKey: "instagram",
   },
   {
-    name: "Mintkit/ToolTrove",
-    url: "https://mintkit.onrender.com/apps",
-    localUrl: "http://localhost:5177/",
-    description: "A unified Mintkit hub for developer tools, media tools, finance utilities and project discovery.",
-    tag: "All-in-one hub",
-    theme: "developer-tools",
-    color: "#7c3aed",
-    iconKey: "code",
-  },
-  {
     name: "NewsPulse",
     url: "https://getyournewspulse.netlify.app/",
     localUrl: "http://localhost:5178/",
@@ -105,6 +95,16 @@ export const ALL_APPS = [
     theme: "writing",
     color: "#a855f7",
     iconKey: "text",
+  },
+  {
+    name: "Video Studio",
+    url: "https://video-studio-editor.vercel.app/",
+    localUrl: "http://localhost:5185/",
+    description: "Trim, merge, crop, resize, compress, convert and transform videos locally in your browser.",
+    tag: "Video",
+    theme: "video",
+    color: "#c026d3",
+    iconKey: "video",
   },
   {
     name: "Youtube Downloader",
